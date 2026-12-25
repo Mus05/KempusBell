@@ -1,13 +1,11 @@
 {
-  "kod": 17,
-  "nama": "1.15",
-  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.15/KempusBell-1.15.apk",
-  "saiz": 58329056,
-  "sha256": "a2e3eb38c85437addb8afe933d2fe400b03b9b190243f32ee9249c3cbe999cf9",
+  "kod": 19,
+  "nama": "1.16",
+  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.16/KempusBell-1.16.apk",
+  "saiz": 58331052,
+  "sha256": "d42deccf885fbade3f8727dda9266f87de27695d5a93b40ba774074f68a37ae2",
   "nota": [
-    "A new look: living campus, Campus Bubble and opening",
-    "Six redesigned widgets with a student who really walks",
-    "Search, weekly recap and My QR",
-    "The music player has been removed"
+    "A donation card at the end of the home screen, for anyone who wants to buy the developer a coffee",
+    "My QR now recognises names in more bank codes"
   ]
 }
