@@ -80,6 +80,7 @@ input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;bac
 .row figcaption{margin-bottom:22px;color:var(--ink2)}.row figcaption b{display:block;color:var(--ink);font-size:19px}
 .row .ph{border-bottom:0;border-radius:46px 46px 0 0;height:clamp(380px,42vw,520px);box-shadow:none}
 .nota{background:light-dark(#d5dcf3,#1b2036);--rule:light-dark(#aab5dc,#38406a)}
+.vlt{background:#10161e;color:var(--cream);--ink2:#b4bbc7;--rule:#2d3643}
 .pok{background:light-dark(#f7d9df,#33191f)}
 .pok ol{list-style:none;padding:0;margin:44px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2.4vw,30px)}
 .pok img{width:100%;height:auto;border-radius:26px}.pok li p{margin-top:14px;font-weight:650}
@@ -132,7 +133,7 @@ nav a:not(.logo):not(:last-child){display:none}
 <section class="hero" id="top">
   <nav aria-label="Main">
     <a class="logo" href="#top"><span class="ico"></span>KempusBell</a>
-    <a href="#video">Video</a><a href="#features">Features</a><a href="#themes">Themes</a><a href="#faq">FAQ</a><a href="#coffee" data-bmc hidden>Support</a><a href="#download">Download</a>
+    <a href="#video">Video</a><a href="#features">Features</a><a href="#vault">Vault</a><a href="#themes">Themes</a><a href="#faq">FAQ</a><a href="#coffee" data-bmc hidden>Support</a><a href="#download">Download</a>
   </nav>
   <div class="top">
     <div>
@@ -185,7 +186,7 @@ nav a:not(.logo):not(:last-child){display:none}
 </section>
 
 <section class="vid" id="video"><div class="in">
-  <h2>See KempusBell in 76 seconds.</h2>
+  <h2>See KempusBell in 86 seconds.</h2>
   <p class="lead">Press play, or jump to the part you want to see.</p>
   <div class="play">
     <video id="v" playsinline preload="none" poster="img/poster.webp" src="promo.mp4" aria-label="KempusBell promo video"></video>
@@ -205,7 +206,7 @@ nav a:not(.logo):not(:last-child){display:none}
       <div><dt>Deadlines and exams</dt><dd>Assignments due in the next seven days, and the days left until your next exam.</dd></div>
     </dl>
   </div>
-  <div class="ph cut"><img src="img/utama.webp" width="822" height="1294" alt="KempusBell home screen: the student walks to CSC1013, which starts in 7 minutes"></div>
+  <div class="ph cut"><img src="img/utama.webp" width="822" height="1294" alt="KempusBell home screen: Programming is in progress, with one hour and 35 minutes left"></div>
 </div></section>
 
 <section class="sem"><div class="in">
@@ -224,6 +225,7 @@ nav a:not(.logo):not(:last-child){display:none}
     <h2>Write straight on your lecturer's slides.</h2>
     <p class="lead">Open a PDF, Word file, PowerPoint or image in Stylus Notes, or start with a blank notebook. Use a stylus or your finger.</p>
     <dl>
+      <div><dt>A real bookshelf</dt><dd>Cloth covers you design yourself, and pens that stand ready in the tray.</dd></div>
       <div><dt>Neat shapes</dt><dd>Draw, hold for a moment, and rough lines and circles are tidied up.</dd></div>
       <div><dt>Tape over answers</dt><dd>Cover the key parts, then tap to check yourself while revising.</dd></div>
       <div><dt>Lasso</dt><dd>Move, copy, recolour, or turn handwriting into text.</dd></div>
@@ -232,6 +234,19 @@ nav a:not(.logo):not(:last-child){display:none}
   </div>
 </div></section>
 
+<section class="vlt" id="vault"><div class="in two">
+  <div>
+    <h2>A Vault for everything private.</h2>
+    <p class="lead">Passwords, cards, ID, Wi-Fi and private files, encrypted on your phone. Only your master password or your fingerprint opens it.</p>
+    <dl>
+      <div><dt>Locked for real</dt><dd>AES-256 encryption. Nothing is sent anywhere, screenshots are blocked, and it locks itself when you leave.</dd></div>
+      <div><dt>Two-step codes</dt><dd>The changing six-digit codes sit right beside the password.</dd></div>
+      <div><dt>Strong passwords, made for you</dt><dd>Random characters or easy words, and a check-up that finds the weak and reused ones.</dd></div>
+      <div><dt>Your own backup</dt><dd>One encrypted file to keep somewhere safe. Forget the master password and nobody can open it, not even us.</dd></div>
+    </dl>
+  </div>
+  <div class="ph cut"><img loading="lazy" src="img/vault.webp" width="822" height="1294" alt="The Vault: password check-up score, categories and favourites"></div>
+</div></section>
 <section class="pok"><div class="in">
   <h2>As the semester goes, your plant grows.</h2>
   <p class="lead">Water it every day. Finished tasks, assignments and focus sessions become fertiliser. If you forget, it only wilts. It never dies.</p>
@@ -250,16 +265,17 @@ nav a:not(.logo):not(:last-child){display:none}
       <div><dt>59 zones in Malaysia</dt><dd>Times come from JAKIM e-Solat. 27 other countries are supported too.</dd></div>
       <div><dt>12 azan recordings</dt><dd>Three work offline. You can also use your own audio file.</dd></div>
       <div><dt>Prayer by prayer</dt><dd>A separate azan for Subuh, and each prayer can be turned on or off.</dd></div>
+      <div><dt>Qibla and prayer record</dt><dd>A live compass, the Hijri date, and a seven-day record you tick yourself.</dd></div>
     </dl>
   </div>
-  <div class="ph cut"><img loading="lazy" src="img/solat.webp" alt="Prayer times for the Gombak zone"></div>
+  <div class="ph cut"><img loading="lazy" src="img/solat.webp" alt="Prayer times for the Gombak zone: a mosque under the afternoon sky, with the sun on its way from Zohor to Asr"></div>
 </div></section>
 
 <section class="wid"><div class="in two flip">
   <img loading="lazy" src="img/widget.webp" width="1312" height="864" alt="Widgets: Campus Bubble, next class with assignments, class pill, class ring, week grid">
   <div>
     <h2>What matters, on your home screen.</h2>
-    <p class="lead">Six glass widgets, in clear, tinted or dark.</p>
+    <p class="lead">Six glass widgets, in clear, tinted or dark. They keep their neat phone size on tablets and in landscape.</p>
     <dl>
       <div><dt>Campus Bubble</dt><dd>The student really walks to class on your home screen.</dd></div>
       <div><dt>Next</dt><dd>Class, assignments and tasks in one widget.</dd></div>
@@ -273,7 +289,7 @@ nav a:not(.logo):not(:last-child){display:none}
 <section><div class="in">
   <h2>And the rest of campus life.</h2>
   <div class="cols">
-    <dl><div><dt>Document editor</dt><dd>Word, Excel and PowerPoint, offline.</dd></div><div><dt>File converter</dt><dd>PDF, DOCX, PPTX, XLSX, images and more.</dd></div><div><dt>QR studio</dt><dd>Design QR codes, each one tested to make sure it scans.</dd></div><div><dt>File manager</dt><dd>Keep notes and attachments in folders.</dd></div><div><dt>Search</dt><dd>Find any subject, note, file or tool in one place.</dd></div></dl>
+    <dl><div><dt>Document editor</dt><dd>Word, Excel and PowerPoint, offline, with a real preview of every file.</dd></div><div><dt>File converter</dt><dd>PDF, DOCX, PPTX, XLSX, images and more.</dd></div><div><dt>QR studio</dt><dd>Design QR codes, each one tested to make sure it scans.</dd></div><div><dt>File manager</dt><dd>Keep notes and attachments in folders.</dd></div><div><dt>Search</dt><dd>Find any subject, note, file or tool in one place.</dd></div></dl>
     <dl><div><dt>Focus mode</dt><dd>A timer, Do Not Disturb and a seven-day chart.</dd></div><div><dt>Exam mode</dt><dd>Countdown, venue, seat number and topics.</dd></div><div><dt>CGPA calculator</dt><dd>Work out your GPA and CGPA, or predict this semester.</dd></div><div><dt>Today's rhythm</dt><dd>Your whole day on one line, with classes and prayers.</dd></div><div><dt>University portals</dt><dd>Buttons to your campus sites, with your own pictures.</dd></div></dl>
     <dl><div><dt>My QR</dt><dd>Keep your bank or profile QR ready to show a friend. It stays on your phone.</dd></div><div><dt>10 break-time games</dt><dd>Play solo or with friends on one phone.</dd></div><div><dt>Weekly recap</dt><dd>Your classes, focus and deadlines as a short story to share.</dd></div><div><dt>Backup</dt><dd>Move your data with QR codes or a JSON file.</dd></div><div><dt>Six languages</dt><dd>Malay, English, Chinese, Tamil, Indonesian and Arabic.</dd></div></dl>
   </div>
@@ -292,13 +308,13 @@ nav a:not(.logo):not(:last-child){display:none}
   <div class="ph cut"><img loading="lazy" src="img/kampus.webp" alt="KempusBell Campus tab with study tools"></div>
   <div>
     <h2>Install KempusBell.</h2>
-    <p class="lead">Version <span data-v="nama">1.17</span> for Android 8.0 or later. It installs from an APK file, not through the Play Store.</p>
+    <p class="lead">Version <span data-v="nama">1.18</span> for Android 8.0 or later. It installs from an APK file, not through the Play Store.</p>
     <ol>
       <li>Download the APK on your phone.</li>
       <li>Open the file. If asked, allow your browser to install apps.</li>
       <li>Follow the setup: profile, semester, theme, prayer times and permissions. You can choose English in the first step.</li>
     </ol>
-    <a class="btn" id="apk" href="https://github.com/Mus05/KempusBell/releases/download/v1.17/KempusBell-1.17.apk" download><span>Download APK (<span data-v="mb">59</span> MB)</span></a>
+    <a class="btn" id="apk" href="https://github.com/Mus05/KempusBell/releases/download/v1.18/KempusBell-1.18.apk" download><span>Download APK (<span data-v="mb">59</span> MB)</span></a>
   </div>
 </div></section>
 
@@ -361,7 +377,7 @@ setTheme(cur);
 const v=$('v');
 const main=t=>{$('mula').hidden=true;v.controls=true;if(t!=null){if(v.readyState)v.currentTime=t;else v.addEventListener('loadedmetadata',()=>{v.currentTime=t},{once:true})}v.play().catch(()=>{})};
 $('mula').addEventListener('click',()=>main());
-$('bab').innerHTML=[[8,'Live classes'],[15,'Campus Bubble'],[20,'Timetable and tasks'],[28,'Stylus Notes'],[33,'Editor and converter'],[38,'Focus and exams'],[43,'Plant Care'],[48,'Prayer times'],[53,'Widgets'],[58,'10 games'],[63,'Themes'],[67,'Languages']]
+$('bab').innerHTML=[[8,'Live classes'],[15,'Campus Bubble'],[20,'Timetable and tasks'],[28,'Stylus Notes'],[33,'Editor and converter'],[38,'The Vault'],[43,'Plant Care'],[48,'Prayer times'],[53,'Widgets'],[58,'Focus and exams'],[63,'10 games'],[73,'Themes, 6 languages']]
   .map(([t,n])=>`<li><button data-t="${t}"><span>${Math.floor(t/60)}:${String(t%60).padStart(2,'0')}</span>${n}</button></li>`).join('');
 $('bab').addEventListener('click',e=>{const b=e.target.closest('button');if(b)main(+b.dataset.t)});
 

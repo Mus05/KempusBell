@@ -1,14 +1,14 @@
 {
-  "kod": 21,
-  "nama": "1.17",
-  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.17/KempusBell-1.17.apk",
-  "saiz": 58755656,
-  "sha256": "6ac0125925e13b67a189c68b696dabe3a50bd6824dca762920419964eb5753fe",
+  "kod": 23,
+  "nama": "1.18",
+  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.18/KempusBell-1.18.apk",
+  "saiz": 59076443,
+  "sha256": "e23feecf6f5fe3c9e627752ee2d53568fbce696e3094f6daa0556468dea3cbf7",
   "nota": [
-    "15 bell sounds for class reminders, and the bell now also rings when class starts",
-    "After class the student goes home again, on the bubble, widgets, home screen and notification",
-    "19 ways to travel to class, from bicycle and train to a dinosaur: choose once and everything follows",
-    "Plant Care redrawn: a window sill under the real sky, a watering can and four new plants",
-    "A reminder to check every class after scanning a timetable picture"
+    "New: a Vault for passwords, cards, ID and private files, encrypted on your phone and opened with your fingerprint",
+    "Prayer times redrawn under the real sky, with a qibla compass, the Hijri date and a prayer record",
+    "Stylus Notes: a real bookshelf, cloth covers and pens that stand ready in the tray",
+    "Documents show a real preview of every file",
+    "Widgets keep their neat phone size on tablets and in landscape"
   ]
 }
