@@ -1,11 +1,14 @@
 {
-  "kod": 19,
-  "nama": "1.16",
-  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.16/KempusBell-1.16.apk",
-  "saiz": 58331052,
-  "sha256": "d42deccf885fbade3f8727dda9266f87de27695d5a93b40ba774074f68a37ae2",
+  "kod": 21,
+  "nama": "1.17",
+  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.17/KempusBell-1.17.apk",
+  "saiz": 58755656,
+  "sha256": "6ac0125925e13b67a189c68b696dabe3a50bd6824dca762920419964eb5753fe",
   "nota": [
-    "A donation card at the end of the home screen, for anyone who wants to buy the developer a coffee",
-    "My QR now recognises names in more bank codes"
+    "15 bell sounds for class reminders, and the bell now also rings when class starts",
+    "After class the student goes home again, on the bubble, widgets, home screen and notification",
+    "19 ways to travel to class, from bicycle and train to a dinosaur: choose once and everything follows",
+    "Plant Care redrawn: a window sill under the real sky, a watering can and four new plants",
+    "A reminder to check every class after scanning a timetable picture"
   ]
 }
