@@ -1,14 +1,14 @@
 {
-  "kod": 23,
-  "nama": "1.18",
-  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.18/KempusBell-1.18.apk",
-  "saiz": 59076443,
-  "sha256": "e23feecf6f5fe3c9e627752ee2d53568fbce696e3094f6daa0556468dea3cbf7",
+  "kod": 25,
+  "nama": "1.19",
+  "apk": "https://github.com/Mus05/KempusBell/releases/download/v1.19/KempusBell-1.19.apk",
+  "saiz": 59514320,
+  "sha256": "0bde91a39da7e24f95e6a6f6fb6d1903e3bcc57995139715bf3ebfd36dc24eff",
   "nota": [
-    "New: a Vault for passwords, cards, ID and private files, encrypted on your phone and opened with your fingerprint",
-    "Prayer times redrawn under the real sky, with a qibla compass, the Hijri date and a prayer record",
-    "Stylus Notes: a real bookshelf, cloth covers and pens that stand ready in the tray",
-    "Documents show a real preview of every file",
-    "Widgets keep their neat phone size on tablets and in landscape"
+    "Break-time games redesigned: a campus lounge, animated boards, sounds, trophies and proper win screens",
+    "Fixed: Quick Tap, Math Duel and Rock Paper Scissors opened as an empty screen",
+    "Focus Mode is a desk by the window with a dial you can turn, a finish screen and a five-week map",
+    "Timetable, calendar, tasks, exams, CGPA, attendance, notes, files and settings all have a new look",
+    "Mark assignments as handed in, and see how many classes you can still miss"
   ]
 }
